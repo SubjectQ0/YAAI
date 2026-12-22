@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dls5yhj5wqutq"]
+
+[ext_resource type="Script" uid="uid://bugbt5y54rckq" path="res://Script/YAAI.gd" id="1_xoc3t"]
+
+[node name="YAAI" type="Node2D" unique_id=1647135520]
+script = ExtResource("1_xoc3t")
